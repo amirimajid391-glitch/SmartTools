@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21163d">
+  <title>SmartTools | ابزارهای جادویی</title>
+  <link rel="stylesheet" href="hermion.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">✦ SmartTools</a>
+    <button id="themeBtn" aria-label="تغییر تم">☀️</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">✧ جعبه ابزار دیجیتال ✧</span>
+      <h1>به دنیای <span>SmartTools</span> خوش آمدی!</h1>
+      <p>ابزارهای کاربردی، سریع و رایگان در یک دنیای پیکسلی.</p>
+      <input id="search" type="search" placeholder="🔎 جست‌وجوی ابزار...">
+    </section>
+
+    <section class="tools">
+      <article class="tool" data-name="ماشین حساب calculator">
+        <div class="symbol">🧮</div>
+        <h2>ماشین حساب</h2>
+        <p>محاسبات روزانه‌ات را انجام بده.</p>
+        <button onclick="showTool('calculator')">باز کردن ابزار</button>
+      </article>
+
+      <article class="tool" data-name="تبدیل واحد converter">
+        <div class="symbol">📏</div>
+        <h2>تبدیل واحد</h2>
+        <p>تبدیل طول، وزن و دما.</p>
+        <button onclick="showTool('converter')">باز کردن ابزار</button>
+      </article>
+
+      <article class="tool" data-name="کارگاه متن text">
+        <div class="symbol">📜</div>
+        <h2>کارگاه متن</h2>
+        <p>شمارش کلمات و مرتب‌سازی متن.</p>
+        <button onclick="showTool('text')">باز کردن ابزار</button>
+      </article>
+
+      <article class="tool" data-name="انتخاب رنگ color">
+        <div class="symbol">🎨</div>
+        <h2>انتخاب رنگ</h2>
+        <p>کد رنگ دلخواهت را پیدا کن.</p>
+        <button onclick="showTool('color')">باز کردن ابزار</button>
+      </article>
+    </section>
+
+    <section id="workspace" class="workspace" hidden>
+      <button class="back" onclick="closeTool()">← بازگشت</button>
+      <div id="toolContent"></div>
+    </section>
+  </main>
+
+  <footer>ساخته‌شده با ✦ برای علاقه‌مندان دنیای دیجیتال</footer>
+  <script src="ron.js"></script>
+</body>
+</html>
